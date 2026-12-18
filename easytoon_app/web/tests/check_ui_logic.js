@@ -1,0 +1,15 @@
+global.window = {};
+require("../data.js");
+const L = require("../js/logic.js");
+const assert = require("assert");
+const now = new Date("2026-12-19T12:00:00+09:00");
+assert.strictEqual(L.daysLeft({ applyEnd: "2026-12-26T18:00:00+09:00" }, now), 7);
+assert.strictEqual(L.daysLeft({}, now), null);
+assert.deepStrictEqual(L.prepItems({ attachments: [{ name: "x" }] }).map(i => i.id), ["att0", "method", "target"]);
+const D = window.YI_DATA;
+assert.deepStrictEqual(L.incomeOptions(D).map(o => o.label), ["모름", "150% 이하", "180% 이하", "180% 초과"]);
+assert.deepStrictEqual(L.incomeOptions([{}]), []);
+assert.deepStrictEqual(L.conditionGroups(D).map(g => g.group), ["가구 형태", "재학 상태", "주거 형태", "취업 상태"]);
+assert.deepStrictEqual(L.conditionGroups([{}]), []);
+assert.strictEqual(L.documentNames(D).length, 5);
+console.log("UI 로직 검증 통과");

@@ -1,0 +1,43 @@
+{
+  "labels": {
+    "WLF00006125": "중복 제한",
+    "WLF00001060": "중복 가능",
+    "WLF00006008": "언급 없음",
+    "WLF00003245": "중복 제한의 상대 정책"
+  },
+  "exclusive_pairs": [
+    [
+      "WLF00006125",
+      "WLF00003245"
+    ]
+  ],
+  "cases": [
+    {
+      "name": "관악구",
+      "args": {
+        "age": 25,
+        "income": 60,
+        "district": "관악구"
+      },
+      "selected": [
+        "WLF00001060",
+        "WLF00003245"
+      ],
+      "total_benefit": 9739200
+    },
+    {
+      "name": "용산구",
+      "args": {
+        "age": 25,
+        "income": 60,
+        "district": "용산구"
+      },
+      "selected": [
+        "WLF00001060",
+        "WLF00006008",
+        "WLF00003245"
+      ],
+      "total_benefit": 9839200
+    }
+  ]
+}

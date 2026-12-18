@@ -1,0 +1,56 @@
+{
+  "source": "한국사회보장정보원_지자체복지서비스",
+  "list_item": {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "충청북도 옥천군 미래전략국 성장정책과",
+    "ctpvNm": "충청북도",
+    "inqNum": "392628",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20260723",
+    "lifeNmArray": "청년",
+    "servDgst": "관내 거주 청년들에게 일정액의 월세를 지원하여 경제적 자립 기반 구축 및 생활 안정을 도모하기 위한 사업입니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004004&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00004004",
+    "servNm": "청년 월세 지원",
+    "sggNm": "옥천군",
+    "sprtCycNm": "분기",
+    "srvPvsnNm": "현금지급"
+  },
+  "detail": {
+    "resultCode": "0",
+    "resultMessage": "SUCCESS",
+    "servId": "WLF00004004",
+    "servNm": "청년 월세 지원",
+    "enfcBgngYmd": "20210329",
+    "enfcEndYmd": "99991231",
+    "bizChrDeptNm": "충청북도 옥천군 미래전략국 성장정책과",
+    "ctpvNm": "충청북도",
+    "sggNm": "옥천군",
+    "servDgst": "관내 거주 청년들에게 일정액의 월세를 지원하여 경제적 자립 기반 구축 및 생활 안정을 도모하기 위한 사업입니다.",
+    "lifeNmArray": "청년",
+    "intrsThemaNmArray": "서민금융",
+    "sprtCycNm": "분기",
+    "srvPvsnNm": "현금지급",
+    "aplyMtdNm": "방문",
+    "sprtTrgtCn": "신청일 현재 옥천군에 주민등록상 주소지를 두고 월세 주택에 거주하고 있는 19~39세 무주택 청년을 지원합니다.",
+    "slctCritCn": "신청일 현재 옥천군에 주민등록상 주소지를 두고 실제 거주하고 있는 청년을 지원합니다.■ 연령요건: 19세 이상 39세 이하■ 재산요건: 무주택자(주민등록상 세대주, 세대원 모두 / 단, 동거인 제외)■ 소득요건: 기준중위소득 180% 이하· 소득이 없는 경우 부모의 기준중위소득으로 판단· 부부의 경우 주민등록을 달리 두어도 소득 합산■ 주택요건: 임차보증금 5천만원 이하 및 월세 50만원 이하의 주택· 부동산 소재지도 옥천군이어야 함※ 요건충족 대상자가 많을 경우 자체 심사에 따라 우선 순위를 결정하여 최종 선정",
+    "alwServCn": "■ 월 10만원, 연 최대 120만원을 지원합니다.(분기별 지급)",
+    "aplyMtdCn": "■ 신청 기간 내 옥천군청 성장정책과에 직접 방문 신청합니다.",
+    "inqNum": "392628",
+    "lastModYmd": "20260723",
+    "inqplCtadrList": {
+      "wlfareInfoDtlCd": "010",
+      "wlfareInfoReldCn": "043-730-3783",
+      "wlfareInfoReldNm": "옥천군 성장정책과"
+    },
+    "baslawList": {
+      "wlfareInfoDtlCd": "030",
+      "wlfareInfoReldNm": "옥천군 청년 기본 조례"
+    },
+    "basfrmList": {
+      "wlfareInfoDtlCd": "040",
+      "wlfareInfoReldCn": "https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260720UUWBM1754380201760104&atcflSn=1",
+      "wlfareInfoReldNm": "옥천군 청년 기본 조례.hwp"
+    }
+  }
+}

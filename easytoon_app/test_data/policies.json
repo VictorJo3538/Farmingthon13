@@ -1,0 +1,120 @@
+[
+  {
+    "id": "WLF00006125",
+    "district": "관악구",
+    "title": "관악구 청년 어학·자격시험 응시료 지원",
+    "category": "employment",
+    "benefit_type": "subsidy",
+    "host_org": "서울특별시 관악구 청년문화국 청년정책과",
+    "super_region": "서울",
+    "age_min": 19,
+    "age_max": 39,
+    "income_threshold": null,
+    "income_threshold_min": null,
+    "target_unemployed_only": true,
+    "benefit_start_lag_days": 0,
+    "apply_start": null,
+    "is_open_ended": true,
+    "exclusive_with": [
+      "국민취업지원제도"
+    ],
+    "is_supplementary": false,
+    "is_active": true,
+    "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006125&wlfareInfoReldBztpCd=02",
+    "confidence": 1.0,
+    "tiers": [
+      {
+        "max_income_ratio": null,
+        "monthly_benefit": 100000,
+        "duration_months": 1
+      }
+    ]
+  },
+  {
+    "id": "WLF00001060",
+    "district": "",
+    "title": "대학생 근로장학금 지원",
+    "category": "scholarship",
+    "benefit_type": "subsidy",
+    "host_org": "교육부 청년장학지원과",
+    "super_region": "전국",
+    "age_min": null,
+    "age_max": null,
+    "income_threshold": null,
+    "income_threshold_min": null,
+    "target_unemployed_only": false,
+    "benefit_start_lag_days": 0,
+    "apply_start": null,
+    "is_open_ended": true,
+    "exclusive_with": [],
+    "is_supplementary": false,
+    "is_active": true,
+    "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001060&wlfareInfoReldBztpCd=01",
+    "confidence": 1.0,
+    "tiers": [
+      {
+        "max_income_ratio": null,
+        "monthly_benefit": 1023200,
+        "duration_months": 6
+      }
+    ]
+  },
+  {
+    "id": "WLF00006008",
+    "district": "용산구",
+    "title": "용산구 청년 국가자격증 및 어학시험 응시료 지원",
+    "category": "employment",
+    "benefit_type": "subsidy",
+    "host_org": "서울특별시 용산구 기획조정실 일자리정책담당관",
+    "super_region": "서울",
+    "age_min": 19,
+    "age_max": 39,
+    "income_threshold": null,
+    "income_threshold_min": null,
+    "target_unemployed_only": true,
+    "benefit_start_lag_days": 0,
+    "apply_start": null,
+    "is_open_ended": true,
+    "exclusive_with": [],
+    "is_supplementary": false,
+    "is_active": true,
+    "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006008&wlfareInfoReldBztpCd=02",
+    "confidence": 1.0,
+    "tiers": [
+      {
+        "max_income_ratio": null,
+        "monthly_benefit": 100000,
+        "duration_months": 1
+      }
+    ]
+  },
+  {
+    "id": "WLF00003245",
+    "district": "",
+    "title": "국민취업지원제도",
+    "category": "employment",
+    "benefit_type": "subsidy",
+    "host_org": "고용노동부 국민취업지원기획팀",
+    "super_region": "전국",
+    "age_min": 15,
+    "age_max": 69,
+    "income_threshold": null,
+    "income_threshold_min": null,
+    "target_unemployed_only": true,
+    "benefit_start_lag_days": 0,
+    "apply_start": null,
+    "is_open_ended": true,
+    "exclusive_with": [],
+    "is_supplementary": false,
+    "is_active": true,
+    "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003245&wlfareInfoReldBztpCd=01",
+    "confidence": 1.0,
+    "tiers": [
+      {
+        "max_income_ratio": null,
+        "monthly_benefit": 600000,
+        "duration_months": 6
+      }
+    ]
+  }
+]
