@@ -1,0 +1,63 @@
+{
+  "source": "한국사회보장정보원_지자체복지서비스",
+  "list_item": {
+    "aplyMtdNm": "방문, 우편",
+    "bizChrDeptNm": "충청북도 괴산군 행정복지국 경제과",
+    "ctpvNm": "충청북도",
+    "inqNum": "3236",
+    "intrsThemaNmArray": "일자리",
+    "lastModYmd": "20260717",
+    "lifeNmArray": "청년",
+    "servDgst": "고학력 청년실업자에게 정부기관 내의 일자리제공으로 취업의식 고취 및 정부 이해도 제고",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003529&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00003529",
+    "servNm": "청년인턴 사업",
+    "sggNm": "괴산군",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "기타"
+  },
+  "detail": {
+    "resultCode": "0",
+    "resultMessage": "SUCCESS",
+    "servId": "WLF00003529",
+    "servNm": "청년인턴 사업",
+    "enfcBgngYmd": "20130101",
+    "enfcEndYmd": "99991231",
+    "bizChrDeptNm": "충청북도 괴산군 행정복지국 경제과",
+    "ctpvNm": "충청북도",
+    "sggNm": "괴산군",
+    "servDgst": "고학력 청년실업자에게 정부기관 내의 일자리제공으로 취업의식 고취 및 정부 이해도 제고",
+    "lifeNmArray": "청년",
+    "intrsThemaNmArray": "일자리",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "기타",
+    "aplyMtdNm": "방문, 우편",
+    "sprtTrgtCn": "1) 지원대상 - 신청자 본인 주소가 괴산으로 되어있는 자  - 39세이하인자 - 고등학교 졸업 이상인자  2) 선정기준  - 선발기준 점수표에 의거",
+    "slctCritCn": "청년 취업 희망자",
+    "alwServCn": "1) 지급금액  - 월 보수 76,960원/1일(주휴일 및 연차유급휴가수당 별도)    - 2023년도 최저임금(9,620원)고려하여 산출",
+    "aplyMtdCn": "1) 신청방법: 괴산군청 경제과로 신청서 제출",
+    "inqNum": "3236",
+    "lastModYmd": "20260717",
+    "inqplCtadrList": {
+      "wlfareInfoDtlCd": "010",
+      "wlfareInfoReldCn": "043-830-3323",
+      "wlfareInfoReldNm": "괴산군 경제과"
+    },
+    "baslawList": {
+      "wlfareInfoDtlCd": "030",
+      "wlfareInfoReldNm": "괴산군 세부추진계획"
+    },
+    "basfrmList": [
+      {
+        "wlfareInfoDtlCd": "040",
+        "wlfareInfoReldCn": "https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260716UUWBM0940490201410199&atcflSn=1",
+        "wlfareInfoReldNm": "2026년 청년인턴 사업 추진계획.pdf"
+      },
+      {
+        "wlfareInfoDtlCd": "040",
+        "wlfareInfoReldCn": "https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20240626UUWBM1126290091360487&atcflSn=1",
+        "wlfareInfoReldNm": "청년인턴사업 응시서류.hwp"
+      }
+    ]
+  }
+}

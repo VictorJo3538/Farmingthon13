@@ -1,0 +1,63 @@
+{
+  "source": "한국사회보장정보원_지자체복지서비스",
+  "list_item": {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "충청북도 제천시 행정지원국 기획예산과",
+    "ctpvNm": "충청북도",
+    "inqNum": "8260",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20261124",
+    "lifeNmArray": "청년",
+    "servDgst": "청년들의 주택자금 대출 이자를 지원하여 경제적 부담 경감",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005040&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00005040",
+    "servNm": "제천시 청년 주택자금 이자 지원사업",
+    "sggNm": "제천시",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현금지급"
+  },
+  "detail": {
+    "resultCode": "0",
+    "resultMessage": "SUCCESS",
+    "servId": "WLF00005040",
+    "servNm": "제천시 청년 주택자금 이자 지원사업",
+    "enfcBgngYmd": "20220901",
+    "enfcEndYmd": "99991231",
+    "bizChrDeptNm": "충청북도 제천시 행정지원국 기획예산과",
+    "ctpvNm": "충청북도",
+    "sggNm": "제천시",
+    "servDgst": "청년들의 주택자금 대출 이자를 지원하여 경제적 부담 경감",
+    "lifeNmArray": "청년",
+    "intrsThemaNmArray": "서민금융",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현금지급",
+    "aplyMtdNm": "방문",
+    "sprtTrgtCn": "제천시에 거주하는 19~45세 청년 중 주택구입자금 또는 전세보증금 대출이 있는 자 중 세부요건 해당자(공고문 참조)",
+    "slctCritCn": "소득금액증명원, 원천징수영수증, 주택소유확인서류, 재산세 과세증명 등 소득 재산관련 구비서류 제출 및 검토",
+    "alwServCn": "- 주택자금 대출이자 지급(세부 지급기준은 공고문 참조) 전년도 지급대상자도 당해연도 신규신청 필요- 최대1억원 한도 내에서 대출이자 3% 지원",
+    "aplyMtdCn": "주소지 읍면동 주민센터에 구비서류 제출",
+    "inqNum": "8260",
+    "lastModYmd": "20261124",
+    "inqplCtadrList": {
+      "wlfareInfoDtlCd": "010",
+      "wlfareInfoReldCn": "043-641-5273",
+      "wlfareInfoReldNm": "제천시 미래정책과"
+    },
+    "baslawList": {
+      "wlfareInfoDtlCd": "030",
+      "wlfareInfoReldNm": "제천시 청년 기본 조례"
+    },
+    "basfrmList": [
+      {
+        "wlfareInfoDtlCd": "040",
+        "wlfareInfoReldCn": "https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20230512UUWBM1015410034388027&atcflSn=1",
+        "wlfareInfoReldNm": "공고문 및 신청서.hwp"
+      },
+      {
+        "wlfareInfoDtlCd": "040",
+        "wlfareInfoReldCn": "https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20240613UUWBM1123120089337344&atcflSn=1",
+        "wlfareInfoReldNm": "제천시 청년 기본 조례.pdf"
+      }
+    ]
+  }
+}

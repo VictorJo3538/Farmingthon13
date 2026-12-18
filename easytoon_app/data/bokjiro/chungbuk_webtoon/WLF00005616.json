@@ -1,0 +1,63 @@
+{
+  "source": "한국사회보장정보원_지자체복지서비스",
+  "list_item": {
+    "aplyMtdNm": "방문",
+    "bizChrDeptNm": "충청북도 보은군 경제정책실",
+    "ctpvNm": "충청북도",
+    "inqNum": "3656",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20250614",
+    "lifeNmArray": "청년",
+    "servDgst": "보은군 내 구직자들의 취업 면접수당을 지원하여 취업률을 제고하고 지역정착을 유도하고자 합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005616&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00005616",
+    "servNm": "보은군 청년 면접수당 지원사업",
+    "sggNm": "보은군",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "지역화폐"
+  },
+  "detail": {
+    "resultCode": "0",
+    "resultMessage": "SUCCESS",
+    "servId": "WLF00005616",
+    "servNm": "보은군 청년 면접수당 지원사업",
+    "enfcBgngYmd": "20240306",
+    "enfcEndYmd": "99991231",
+    "bizChrDeptNm": "충청북도 보은군 경제정책실",
+    "ctpvNm": "충청북도",
+    "sggNm": "보은군",
+    "servDgst": "보은군 내 구직자들의 취업 면접수당을 지원하여 취업률을 제고하고 지역정착을 유도하고자 합니다.",
+    "lifeNmArray": "청년",
+    "intrsThemaNmArray": "서민금융",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "지역화폐",
+    "aplyMtdNm": "방문",
+    "sprtTrgtCn": "신청일 기준 신청자의 주민등록상 주소지가 보은군으로 등록되어 있는 18세 이상 45세 이하 보은군민으로, 보은군 기업에 취업면접을 응시한 경우 면접 1회당 5만원의 지역상품권을 지급합니다.(1인당 최대 3건 지원)",
+    "slctCritCn": "- 신청자의 주민등록상 주소지가 신청일 기준 보은군으로 등록되어 있는 자- 만 18~45세 청년- 관내 기업에 면접 응시자",
+    "alwServCn": "면접 1회당 5만원의 지역상품권을 지급합니다.(개인당 연 최대 3회 지원)",
+    "aplyMtdCn": "보은군 일자리종합지원센터(충북 보은군 보은읍 군청길 38-1)에 직접 방문하여 신청합니다.",
+    "inqNum": "3656",
+    "lastModYmd": "20250614",
+    "inqplCtadrList": [
+      {
+        "wlfareInfoDtlCd": "010",
+        "wlfareInfoReldCn": "043-543-9173",
+        "wlfareInfoReldNm": "보은군 일자리종합지원센터"
+      },
+      {
+        "wlfareInfoDtlCd": "010",
+        "wlfareInfoReldCn": "043-540-3537",
+        "wlfareInfoReldNm": "보은군 경제정책실 일자리지원팀"
+      }
+    ],
+    "baslawList": {
+      "wlfareInfoDtlCd": "030",
+      "wlfareInfoReldNm": "고용정책기본법 제6조 제3항"
+    },
+    "basfrmList": {
+      "wlfareInfoDtlCd": "040",
+      "wlfareInfoReldCn": "https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20240702UUWBM1659030092242181&atcflSn=1",
+      "wlfareInfoReldNm": "보은군 청년 면접수당 지원사업 신청서.hwp"
+    }
+  }
+}

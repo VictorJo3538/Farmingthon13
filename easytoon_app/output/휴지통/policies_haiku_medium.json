@@ -1,0 +1,39 @@
+[
+  {
+    "id": "315000000269",
+    "district": "강서구",
+    "title": "강서구 전세피해지원금(청년 월세) 지원",
+    "category": "housing",
+    "benefit_type": "subsidy",
+    "host_org": "서울특별시 강서구",
+    "super_region": "서울",
+    "age_min": null,
+    "age_max": null,
+    "income_type": "none",
+    "income_standard": null,
+    "income_threshold": null,
+    "income_threshold_min": null,
+    "parent_income_threshold": null,
+    "target_unemployed_only": false,
+    "situational_condition": "강서구 주민등록 필수. 다음 중 하나에 해당: (a) 전세사기피해자(국토교통부 장관 결정) 또는 HUG 전세피해확인서 발급자, (b) 민간 월세 주택에 입주한 만 19~39세 청년으로 월세 1회 이상 납부. 신청일 현재 무주택자. 직계존속·형제·자매 등 2촌 이내 혈족의 주택 임차 제외. 민간 월세 주택만 해당(공공임대 월임대료 제외). 정부·타 자치단체 유사 목적 지원과 중복 불가. 만 19~39세 제한은 (b) 청년 월세 경로에만 적용되며 (a) 경로에는 연령 제한이 명시되어 있지 않음.",
+    "benefit_description": "가구당 월 20만원 이내 월세 실비 지원, 최대 12개월. 신청·접수일로부터 7일 이내 지급(토·일·공휴일 제외), 이후 매월 7일 이내 지급. 신청인 본인 명의 계좌로 이체.",
+    "benefit_start_lag_days": 7,
+    "apply_start": "2023-09-06",
+    "apply_end": "2027-07-25",
+    "is_open_ended": false,
+    "exclusive_with": [],
+    "exclusive_scope": "lifetime",
+    "condition_tags": [],
+    "is_supplementary": false,
+    "is_active": true,
+    "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2114408&bnefType=all&svcId=315000000269",
+    "confidence": 0.8,
+    "tiers": [
+      {
+        "max_income_ratio": null,
+        "monthly_benefit": 200000,
+        "duration_months": 12
+      }
+    ]
+  }
+]

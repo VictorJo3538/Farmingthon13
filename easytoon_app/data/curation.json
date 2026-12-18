@@ -1,0 +1,474 @@
+{
+ "WLF00000549": {
+  "category": "주거",
+  "keywords": [
+   "전세",
+   "대출",
+   "이자",
+   "주거"
+  ],
+  "ageMin": 19,
+  "ageMax": 39,
+  "incomeMax": 180,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "age": "있는 청년 세대주를 지원합니다.■ 연령요건: 19세 이상 39세 이하■ 재산요건: 무주택자(주민등록상 세대주",
+   "income": " 모두/단, 동거인 제외) ■ 소득요건: 기준중위소득 180% 이하· 소득이 없는 경우 부모의 기준중위소득"
+  },
+  "webtoon": null,
+  "residency": "required",
+  "documents": [],
+  "conditions": [
+   {
+    "group": "가구 형태",
+    "option": "세대주",
+    "evidence": "청년 세대주"
+   },
+   {
+    "group": "주거 형태",
+    "option": "무주택",
+    "evidence": "무주택자(주민등록상 세대주"
+   }
+  ]
+ },
+ "WLF00003529": {
+  "category": "취업",
+  "keywords": [
+   "인턴",
+   "취업",
+   "일자리"
+  ],
+  "ageMin": null,
+  "ageMax": 39,
+  "incomeMax": null,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "age": " 주소가 괴산으로 되어있는 자  - 39세이하인자 - 고등학교 졸업 이상인자  2"
+  },
+  "webtoon": null,
+  "residency": "required",
+  "documents": [],
+  "conditions": []
+ },
+ "WLF00004004": {
+  "category": "주거",
+  "keywords": [
+   "월세",
+   "자취",
+   "주거"
+  ],
+  "ageMin": 19,
+  "ageMax": 39,
+  "incomeMax": 180,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "age": "주하고 있는 청년을 지원합니다.■ 연령요건: 19세 이상 39세 이하■ 재산요건: 무주택자(주민등록상 세대주",
+   "income": "모두 / 단, 동거인 제외)■ 소득요건: 기준중위소득 180% 이하· 소득이 없는 경우 부모의 기준중위소득"
+  },
+  "webtoon": null,
+  "residency": "required",
+  "documents": [],
+  "conditions": [
+   {
+    "group": "주거 형태",
+    "option": "무주택",
+    "evidence": "무주택자(주민등록상 세대주"
+   },
+   {
+    "group": "주거 형태",
+    "option": "월세 거주",
+    "evidence": "월세 주택에 거주"
+   }
+  ]
+ },
+ "WLF00005040": {
+  "category": "주거",
+  "keywords": [
+   "주택",
+   "이자",
+   "대출",
+   "주거"
+  ],
+  "ageMin": 19,
+  "ageMax": 45,
+  "incomeMax": null,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "age": "제천시에 거주하는 19~45세 청년 중 주택구입자금 또는 전세보증금 대출이"
+  },
+  "webtoon": null,
+  "residency": "required",
+  "documents": [
+   {
+    "name": "소득금액증명원",
+    "evidence": "소득금액증명원, 원천징수영수증, 주택소유확인서류, 재산세 과세증명"
+   },
+   {
+    "name": "원천징수영수증",
+    "evidence": "소득금액증명원, 원천징수영수증, 주택소유확인서류, 재산세 과세증명"
+   },
+   {
+    "name": "주택소유확인서류",
+    "evidence": "소득금액증명원, 원천징수영수증, 주택소유확인서류, 재산세 과세증명"
+   },
+   {
+    "name": "재산세 과세증명",
+    "evidence": "소득금액증명원, 원천징수영수증, 주택소유확인서류, 재산세 과세증명"
+   }
+  ],
+  "conditions": []
+ },
+ "WLF00005041": {
+  "category": "창업",
+  "keywords": [
+   "창업",
+   "보증",
+   "대출"
+  ],
+  "ageMin": 19,
+  "ageMax": 45,
+  "incomeMax": null,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "age": "제천시에 주민등록 및 사업장 주소지를 둔 만19세 이상 45세 이하 청년 중 업력 7년 미만의 사업자(충북"
+  },
+  "webtoon": null,
+  "residency": "required",
+  "documents": [],
+  "conditions": []
+ },
+ "WLF00005063": {
+  "category": "금융",
+  "keywords": [
+   "신용",
+   "부채",
+   "학자금",
+   "대출"
+  ],
+  "ageMin": null,
+  "ageMax": 39,
+  "incomeMax": null,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "age": "만 39세 이하 한국장학재단의 학자금 대출 부실채무"
+  },
+  "webtoon": "credit",
+  "residency": "required",
+  "documents": [],
+  "conditions": []
+ },
+ "WLF00005180": {
+  "category": "창업",
+  "keywords": [
+   "창업",
+   "가게",
+   "사업"
+  ],
+  "ageMin": null,
+  "ageMax": null,
+  "incomeMax": null,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "residency": "소지가 음성군인 자 및 음성군 거주 예정인 자(타지역 거주자는 대상자 선정 "
+  },
+  "webtoon": "startup",
+  "residency": "flexible",
+  "documents": [],
+  "conditions": []
+ },
+ "WLF00005219": {
+  "category": "취업",
+  "keywords": [
+   "면접",
+   "취업",
+   "구직"
+  ],
+  "ageMin": 19,
+  "ageMax": 39,
+  "incomeMax": null,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "age": "성군으로 등록되어 있는 자(신청일 기준)2) 19 ~ 39세3) 관내 또는 관외 기업에 면접 응시자(현재"
+  },
+  "webtoon": "interview",
+  "residency": "required",
+  "documents": [],
+  "conditions": []
+ },
+ "WLF00005221": {
+  "category": "주거",
+  "keywords": [
+   "월세",
+   "자취",
+   "주거"
+  ],
+  "ageMin": 19,
+  "ageMax": 39,
+  "incomeMax": 150,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "age": "신청연도 기준 음성군에 주민등록을 두고 있는 19세~39세 이하 부모님과 별도 거주 무주택 청년 - (",
+   "income": "청년 기준중위소득 150% 이하     ※ 소득이 없는 경우 부모님 기"
+  },
+  "webtoon": "rent",
+  "residency": "required",
+  "documents": [],
+  "conditions": [
+   {
+    "group": "가구 형태",
+    "option": "부모와 별도 거주",
+    "evidence": "부모님과 별도 거주"
+   },
+   {
+    "group": "주거 형태",
+    "option": "무주택",
+    "evidence": "무주택 청년"
+   }
+  ]
+ },
+ "WLF00005616": {
+  "category": "취업",
+  "keywords": [
+   "면접",
+   "취업",
+   "구직"
+  ],
+  "ageMin": 18,
+  "ageMax": 45,
+  "incomeMax": null,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "age": "청일 기준 보은군으로 등록되어 있는 자- 만 18~45세 청년- 관내 기업에 면접 응시자"
+  },
+  "webtoon": null,
+  "residency": "required",
+  "documents": [],
+  "conditions": []
+ },
+ "WLF00002729": {
+  "category": "금융",
+  "keywords": [
+   "통장",
+   "저축",
+   "적금"
+  ],
+  "ageMin": 18,
+  "ageMax": 34,
+  "incomeMax": null,
+  "applyStart": "2026-06-08T00:00:00+09:00",
+  "applyEnd": "2026-06-19T18:00:00+09:00",
+  "evidence": {
+   "age": "지 관악구에 주민등록이 계속 유지되어야 함② 18세~34세 청년 ※출생년월일이 1991. 1. 1.~2",
+   "apply": "통장 신청자격>❍ 모집인원: 총 100명 ❍ 신청기간: 2026. 6. 8.(월)~6. 19.(금"
+  },
+  "webtoon": null,
+  "residency": "required",
+  "documents": [],
+  "conditions": []
+ },
+ "WLF00004197": {
+  "category": "생활",
+  "keywords": [
+   "자립",
+   "수당",
+   "생활비"
+  ],
+  "ageMin": null,
+  "ageMax": null,
+  "incomeMax": null,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {},
+  "webtoon": null,
+  "residency": "required",
+  "documents": [],
+  "conditions": []
+ },
+ "WLF00004791": {
+  "category": "취업",
+  "keywords": [
+   "인턴",
+   "취업",
+   "일자리"
+  ],
+  "ageMin": 19,
+  "ageMax": 39,
+  "incomeMax": null,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "age": "19~39세 미취업 청년(서초구 거주 우대)",
+   "residency": "9~39세 미취업 청년(서초구 거주 우대)"
+  },
+  "webtoon": null,
+  "residency": "flexible",
+  "documents": [],
+  "conditions": [
+   {
+    "group": "취업 상태",
+    "option": "미취업",
+    "evidence": "미취업 청년"
+   }
+  ]
+ },
+ "WLF00005172": {
+  "category": "취업",
+  "keywords": [
+   "자격증",
+   "취업",
+   "시험"
+  ],
+  "ageMin": 19,
+  "ageMax": 39,
+  "incomeMax": null,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "age": "아래 6가지 모두 충족1. 19세~39세 이하 동대문구 거주 미취업청년(대학생 포함)"
+  },
+  "webtoon": null,
+  "residency": "required",
+  "documents": [
+   {
+    "name": "신청서",
+    "evidence": "신청서 및 필수 제출 서류"
+   }
+  ],
+  "conditions": [
+   {
+    "group": "취업 상태",
+    "option": "미취업",
+    "evidence": "동대문구 거주 미취업청년"
+   }
+  ]
+ },
+ "WLF00005234": {
+  "category": "건강",
+  "keywords": [
+   "탈모",
+   "치료",
+   "병원"
+  ],
+  "ageMin": null,
+  "ageMax": 39,
+  "incomeMax": null,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "age": "거주하고 있고, 탈모증을 앓고 있는 39세 이하 성동구민（2026년 기준 1987."
+  },
+  "webtoon": null,
+  "residency": "required",
+  "documents": [],
+  "conditions": []
+ },
+ "WLF00005247": {
+  "category": "금융",
+  "keywords": [
+   "통장",
+   "저축",
+   "적금"
+  ],
+  "ageMin": 18,
+  "ageMax": 34,
+  "incomeMax": null,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "age": "재외국민 신청불가)② 만 18세 ~ 만 34세 청년 ※ 출생년월일이 1991. 1"
+  },
+  "webtoon": null,
+  "residency": "required",
+  "documents": [],
+  "conditions": []
+ },
+ "WLF00005408": {
+  "category": "교육",
+  "keywords": [
+   "어학",
+   "자격증",
+   "응시료",
+   "시험"
+  ],
+  "ageMin": 19,
+  "ageMax": 39,
+  "incomeMax": null,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "age": "연령: 19~39세 청년지역: 강북구 거주(주민등록상) 또는 강",
+   "residency": "청년지역: 강북구 거주(주민등록상) 또는 강북구 소재 대학에 재학(휴학)중인"
+  },
+  "webtoon": null,
+  "residency": "flexible",
+  "documents": [],
+  "conditions": [
+   {
+    "group": "취업 상태",
+    "option": "미취업",
+    "evidence": "미취업 청년"
+   },
+   {
+    "group": "재학 상태",
+    "option": "대학 재학·휴학",
+    "evidence": "강북구 소재 대학교에 재학(휴학) 중인"
+   }
+  ]
+ },
+ "WLF00005414": {
+  "category": "주거",
+  "keywords": [
+   "신혼부부",
+   "전세",
+   "월세",
+   "이자"
+  ],
+  "ageMin": null,
+  "ageMax": null,
+  "incomeMax": null,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {},
+  "webtoon": null,
+  "residency": "required",
+  "documents": [],
+  "conditions": [
+   {
+    "group": "가구 형태",
+    "option": "신혼부부",
+    "evidence": "신혼부부"
+   }
+  ]
+ },
+ "WLF00006130": {
+  "category": "생활",
+  "keywords": [
+   "운동",
+   "체육",
+   "헬스"
+  ],
+  "ageMin": 19,
+  "ageMax": 39,
+  "incomeMax": 150,
+  "applyStart": null,
+  "applyEnd": null,
+  "evidence": {
+   "age": "- 신청일 기준 19~39세 청년- 신청일 기준 1개월 이상 영등포구에 ",
+   "income": "본인 소득이 중위소득 150% 이하인자를 선정할 수 있습니다."
+  },
+  "webtoon": null,
+  "residency": "required",
+  "documents": [],
+  "conditions": []
+ }
+}

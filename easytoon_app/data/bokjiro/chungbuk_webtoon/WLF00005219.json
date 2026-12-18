@@ -1,0 +1,61 @@
+{
+  "source": "한국사회보장정보원_지자체복지서비스",
+  "list_item": {
+    "aplyMtdNm": "인터넷",
+    "bizChrDeptNm": "충청북도 음성군 2030전략실",
+    "ctpvNm": "충청북도",
+    "inqNum": "3358",
+    "intrsThemaNmArray": "서민금융",
+    "lastModYmd": "20260723",
+    "lifeNmArray": "청년",
+    "servDgst": "청년 구직 활성화를 통한 청년 사회구성원 자립 유도 및 지역경제 활력 제고",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005219&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00005219",
+    "servNm": "청년면접수당 지원사업",
+    "sggNm": "음성군",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "지역화폐"
+  },
+  "detail": {
+    "resultCode": "0",
+    "resultMessage": "SUCCESS",
+    "servId": "WLF00005219",
+    "servNm": "청년면접수당 지원사업",
+    "enfcBgngYmd": "20230421",
+    "enfcEndYmd": "99991231",
+    "bizChrDeptNm": "충청북도 음성군 2030전략실",
+    "ctpvNm": "충청북도",
+    "sggNm": "음성군",
+    "servDgst": "청년 구직 활성화를 통한 청년 사회구성원 자립 유도 및 지역경제 활력 제고",
+    "lifeNmArray": "청년",
+    "intrsThemaNmArray": "서민금융",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "지역화폐",
+    "aplyMtdNm": "인터넷",
+    "sprtTrgtCn": "1) 신청자의 주민등록상 주소지가 음성군으로 등록되어 있는 자(신청일 기준)2) 19 ~ 39세3) 관내 또는 관외 기업에 면접 응시자(현재 취업여부 무관)",
+    "slctCritCn": "1) 신청자의 주민등록상 주소지가 음성군으로 등록되어 있는 자(신청일 기준)2) 19 ~ 39세3) 관내 또는 관외 기업에 면접 응시자(현재 취업여부 무관)",
+    "alwServCn": "면접 1회당 5만원 지역화폐(음성행복페이) 지급 (최대3회)",
+    "aplyMtdCn": "온라인 신청",
+    "inqNum": "3358",
+    "lastModYmd": "20260723",
+    "inqplCtadrList": {
+      "wlfareInfoDtlCd": "010",
+      "wlfareInfoReldCn": "043-883-2050",
+      "wlfareInfoReldNm": "음성군 청년센터 청년대로"
+    },
+    "inqplHmpgReldList": {
+      "wlfareInfoDtlCd": "020",
+      "wlfareInfoReldCn": "www.es2030.net",
+      "wlfareInfoReldNm": "음성군 청년센터 청년대로"
+    },
+    "baslawList": {
+      "wlfareInfoDtlCd": "030",
+      "wlfareInfoReldNm": "음성군 청년기본조례 제15조"
+    },
+    "basfrmList": {
+      "wlfareInfoDtlCd": "040",
+      "wlfareInfoReldCn": "https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260720UUWBM1003460201636556&atcflSn=1",
+      "wlfareInfoReldNm": "사업계획서(2026 음성군 청년 면접 지원사업).pdf"
+    }
+  }
+}

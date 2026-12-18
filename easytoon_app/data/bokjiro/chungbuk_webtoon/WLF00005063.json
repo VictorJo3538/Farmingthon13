@@ -1,0 +1,54 @@
+{
+  "source": "한국사회보장정보원_지자체복지서비스",
+  "list_item": {
+    "aplyMtdNm": "인터넷",
+    "bizChrDeptNm": "충청북도 과학인재국 미래인재육성과",
+    "ctpvNm": "충청북도",
+    "inqNum": "2853",
+    "intrsThemaNmArray": "교육, 서민금융",
+    "lastModYmd": "20260723",
+    "lifeNmArray": "청년",
+    "servDgst": "만 39세 이하의 학자금대출 부실채무자로 신용유의정보가 등록되어 취업 및 경제활동에 어려움을 겪고있는 청년들의 경제적 자립기반 마련을 위한 신용회복 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005063&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00005063",
+    "servNm": "청년 부실채무자 신용회복 지원사업",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현금지급"
+  },
+  "detail": {
+    "resultCode": "0",
+    "resultMessage": "SUCCESS",
+    "servId": "WLF00005063",
+    "servNm": "청년 부실채무자 신용회복 지원사업",
+    "enfcBgngYmd": "20180301",
+    "enfcEndYmd": "99991231",
+    "bizChrDeptNm": "충청북도 과학인재국 미래인재육성과",
+    "ctpvNm": "충청북도",
+    "servDgst": "만 39세 이하의 학자금대출 부실채무자로 신용유의정보가 등록되어 취업 및 경제활동에 어려움을 겪고있는 청년들의 경제적 자립기반 마련을 위한 신용회복 지원",
+    "lifeNmArray": "청년",
+    "intrsThemaNmArray": "교육, 서민금융",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현금지급",
+    "aplyMtdNm": "인터넷",
+    "sprtTrgtCn": "만 39세 이하 한국장학재단의 학자금 대출 부실채무자로 신용유의정보에 등록된 자",
+    "slctCritCn": "만 39세 이하 한국장학재단의 학자금대출 부실채무자로 신용유의정보에 등록된 자",
+    "alwServCn": "한국장학재단 분할상환약정 초입금 지원(채무액의 10% 수준)",
+    "aplyMtdCn": "충북인재평생교육진흥원 홈페이지(http://chrdf.or.kr/) 온라인 신청",
+    "inqNum": "2853",
+    "lastModYmd": "20260723",
+    "inqplCtadrList": {
+      "wlfareInfoDtlCd": "010",
+      "wlfareInfoReldCn": "043-224-0229",
+      "wlfareInfoReldNm": "충북인재평생교육진흥원"
+    },
+    "baslawList": {
+      "wlfareInfoDtlCd": "030",
+      "wlfareInfoReldNm": "충청북도 청년 기본 조례 제12조, 제14조"
+    },
+    "basfrmList": {
+      "wlfareInfoDtlCd": "040",
+      "wlfareInfoReldCn": "https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260720UUWBM1044540201648010&atcflSn=1",
+      "wlfareInfoReldNm": "[제2026-51호] 2026년 청년 부실채무자(학자금대출) 신용회복 지원사업 공고.pdf"
+    }
+  }
+}

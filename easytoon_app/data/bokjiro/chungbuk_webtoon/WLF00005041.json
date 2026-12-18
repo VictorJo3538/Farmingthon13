@@ -1,0 +1,49 @@
+{
+  "source": "한국사회보장정보원_지자체복지서비스",
+  "list_item": {
+    "aplyMtdNm": "방문, 인터넷, 모바일앱",
+    "bizChrDeptNm": "충청북도 제천시 미래성장국 미래정책과",
+    "ctpvNm": "충청북도",
+    "inqNum": "4524",
+    "lastModYmd": "20261124",
+    "lifeNmArray": "청년",
+    "servDgst": "소기업, 소상공인의 재정적 부담 경감을 통한 유능한 지역인재 확보",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005041&wlfareInfoReldBztpCd=02",
+    "servId": "WLF00005041",
+    "servNm": "제천시 청년창업 특례보증 지원사업",
+    "sggNm": "제천시",
+    "sprtCycNm": "분기",
+    "srvPvsnNm": "기타"
+  },
+  "detail": {
+    "resultCode": "0",
+    "resultMessage": "SUCCESS",
+    "servId": "WLF00005041",
+    "servNm": "제천시 청년창업 특례보증 지원사업",
+    "enfcBgngYmd": "20230601",
+    "enfcEndYmd": "99991231",
+    "bizChrDeptNm": "충청북도 제천시 미래성장국 미래정책과",
+    "ctpvNm": "충청북도",
+    "sggNm": "제천시",
+    "servDgst": "소기업, 소상공인의 재정적 부담 경감을 통한 유능한 지역인재 확보",
+    "lifeNmArray": "청년",
+    "sprtCycNm": "분기",
+    "srvPvsnNm": "기타",
+    "aplyMtdNm": "방문, 인터넷, 모바일앱",
+    "sprtTrgtCn": "제천시에 주민등록 및 사업장 주소지를 둔 19세 이상 45세 이하 청년 중 업력 7년 미만의 사업자",
+    "slctCritCn": "제천시에 주민등록 및 사업장 주소지를 둔 만19세 이상 45세 이하 청년 중 업력 7년 미만의 사업자(충북신용보증재단 상담을 통한 신청)",
+    "alwServCn": "이차보전금(4.5%/5년) 및 보증수수료(0.8%/최초1년) 지원",
+    "aplyMtdCn": "제천시에 주민등록 및 사업장 주소지를 둔 19~45세 이하 청년 중 업력 7년 미만의 사업자(충북신용보증재단 상담을 통한 신청)",
+    "inqNum": "4524",
+    "lastModYmd": "20261124",
+    "inqplCtadrList": {
+      "wlfareInfoDtlCd": "010",
+      "wlfareInfoReldCn": "043-641-5273",
+      "wlfareInfoReldNm": "제천시 미래정책과"
+    },
+    "baslawList": {
+      "wlfareInfoDtlCd": "030",
+      "wlfareInfoReldNm": "제천시 청년 기본 조례"
+    }
+  }
+}

@@ -1,42 +1,7 @@
-# 보안 및 개인 설정
 .env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-.venv/
-
-# 백엔드 관련 
-backend/venv/
-backend/__pycache__/
+.env.*
+!.env.example
+__pycache__/
 *.pyc
-.pytest_cache/
-
-# 프론트엔드 관련 
-frontend/node_modules/
-frontend/build/
-frontend/dist/
-.eslintcache
-/node_modules
-/.pnp
-.pnp.js
-/coverage
-/build
-
-# 기타 로그 및 시스템 파일
-*.log
-.DS_Store
-Thumbs.db
-
-# ETL Temp Files
-etl_cache.json
-etl_checkpoint.json
-
-# NPM/Yarn Logs
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Cursor 에디터 설정 파일 제외
-.cursor/
-.cursorrules
+node_modules/
+.venv/

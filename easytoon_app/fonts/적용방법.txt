@@ -1,0 +1,2 @@
+BlackHanSans-Regular.ttf - 로고폰트
+PretendardVariable.ttf - 기본폰트
