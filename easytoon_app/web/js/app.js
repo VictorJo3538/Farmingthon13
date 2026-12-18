@@ -38,6 +38,18 @@
     catch (e) { console.error(e); }
   }
 
+  /* 가로 스크롤 막대를 숨겼으니 마우스 휠로 가로 이동 (끝에 닿으면 페이지 세로 스크롤) */
+  document.addEventListener("wheel", function (ev) {
+    if (ev.ctrlKey || ev.shiftKey || !ev.target.closest) return;
+    var el = ev.target.closest(".chips:not(.wrap), .hscroll");
+    if (!el || el.scrollWidth <= el.clientWidth) return;
+    var d = Math.abs(ev.deltaY) >= Math.abs(ev.deltaX) ? ev.deltaY : ev.deltaX;
+    var atStart = el.scrollLeft <= 0, atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 1;
+    if ((d < 0 && atStart) || (d > 0 && atEnd) || d === 0) return;
+    ev.preventDefault();
+    el.scrollLeft += d;
+  }, { passive: false });
+
   window.addEventListener("hashchange", render);
   render();
 })();

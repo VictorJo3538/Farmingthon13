@@ -114,3 +114,5 @@ details.fold .row { display: flex; gap: 10px; margin-top: 10px; }
 .phead a { font-size: 13px; color: #B4B4BE; white-space: nowrap; margin-top: 8px; }
 .crow2 { display: flex; justify-content: space-between; align-items: baseline; }
 .crow2 a { font-size: 13px; color: #B4B4BE; }
+.chips, .hscroll { scrollbar-width: none; }
+.chips::-webkit-scrollbar, .hscroll::-webkit-scrollbar { display: none; }

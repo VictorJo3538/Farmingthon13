@@ -12,3 +12,9 @@ node_modules/
 .venv/
 venv/
 storage/
+
+# 로컬에만 두는 것
+.vscode/
+*.log
+휴지통/
+pages_backup/
