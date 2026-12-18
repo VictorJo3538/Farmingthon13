@@ -113,10 +113,38 @@ def refresh_items(data_dir, skip_ids):
     return out
 
 
+def load_optional(path, default):
+    try:
+        return load(path)
+    except (OSError, ValueError):
+        return default
+
+
+def img_path(v):
+    return f"img/{v}" if isinstance(v, str) and v else None
+
+
+def attach_images(items, images):
+    """images.json 하나만 그림의 출처다. 값은 img/<경로>, 없으면 None."""
+    for it in items:
+        im = images.get(it["id"]) or {}
+        it["thumb"] = img_path(im.get("thumb"))
+        it["cover"] = img_path(im.get("cover"))
+        it["hero"] = img_path(im.get("hero"))
+        it["promo"] = img_path(im.get("promo"))
+        wt = img_path(im.get("webtoon"))
+        it["webtoon"] = {"image": wt, "thumb": it["thumb"]} if wt else None
+        it["webtoonTitle"] = im.get("webtoonTitle") or None
+        it["heroTitle"] = im.get("heroTitle") or None
+        it["promoTitle"] = im.get("promoTitle") or None
+
+
 def build(data_dir=DATA, out_path=None):
     DATA_ = Path(data_dir)
     out_path = Path(out_path) if out_path else WEB / "data.js"
     curation = load(DATA_ / "curation.json")
+    images = load_optional(DATA_ / "images.json", {})
+    extras = load_optional(DATA_ / "extra_benefits.json", [])
     items = []
     for path in sorted(DATA_.glob("bokjiro/*/*.json")):
         raw = load(path)
@@ -157,7 +185,6 @@ def build(data_dir=DATA, out_path=None):
                 item[k] = cur.get(k)
             item["documents"] = cur.get("documents") or []
             item["conditions"] = cur.get("conditions") or []
-            wt = cur.get("webtoon")
         else:
             item.update(
                 category=guess_category(d["servNm"]), keywords=[],
@@ -165,14 +192,15 @@ def build(data_dir=DATA, out_path=None):
                 residency="required", applyStart=None, applyEnd=None,
                 documents=[], conditions=[],
             )
-            wt = None
-        item["webtoon"] = (
-            {"image": f"img/{wt}.webp", "thumb": f"img/{wt}_thumb.webp"}
-            if isinstance(wt, str) else None
-        )
         items.append(item)
 
     items.extend(refresh_items(DATA_, {i["id"] for i in items}))
+    seen = {i["id"] for i in items}
+    for e in extras:
+        if isinstance(e, dict) and e.get("id") and e["id"] not in seen:
+            seen.add(e["id"])
+            items.append(dict(e))
+    attach_images(items, images)
     items.sort(key=lambda x: x["id"])
     # 임시 파일에 다 쓴 뒤 바꿔치기: 중간에 실패해도 기존 data.js는 그대로다.
     tmp = out_path.with_name(out_path.name + ".tmp")
@@ -190,9 +218,22 @@ def build(data_dir=DATA, out_path=None):
 def copy_assets():
     img = WEB / "img"
     img.mkdir(exist_ok=True)
-    for n in ("credit", "rent", "startup", "interview"):
-        for suffix in ("", "_thumb"):
-            shutil.copy2(APP / "pages" / "img" / f"{n}{suffix}.webp", img / f"{n}{suffix}.webp")
+    images = load_optional(DATA / "images.json", {})
+    used = set()
+    for im in images.values():
+        for k in ("thumb", "cover", "hero", "promo", "webtoon"):
+            if isinstance(im.get(k), str) and im[k]:
+                used.add(im[k])
+    for rel in sorted(used):
+        dst = img / rel
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(APP / "pages" / "img" / rel, dst)
+    # 아무 혜택도 안 쓰는 그림은 web/img/에서만 지운다 (pages/img/는 그대로)
+    for f in sorted(img.rglob("*"), reverse=True):
+        if f.is_file() and f.relative_to(img).as_posix() not in used:
+            f.unlink()
+        elif f.is_dir() and not any(f.iterdir()):
+            f.rmdir()
     shutil.copytree(APP / "pages" / "icons", WEB / "icons", dirs_exist_ok=True)
     fonts = WEB / "fonts"
     fonts.mkdir(exist_ok=True)

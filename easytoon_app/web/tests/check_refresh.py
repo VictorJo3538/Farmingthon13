@@ -23,9 +23,9 @@ BASE = json.dumps({"category": "finance", "benefit_type": "subsidy", "income_typ
                    "tiers": [{"max_income_ratio": None, "monthly_benefit": 100000, "duration_months": 12}]})
 
 
-def sandbox():
+def sandbox(extras=False):
     d = Path(tempfile.mkdtemp())
-    shutil.copytree(bd.DATA, d / "data", ignore=shutil.ignore_patterns("refresh"))
+    shutil.copytree(bd.DATA, d / "data", ignore=shutil.ignore_patterns(*(["refresh"] + ([] if extras else ["extra_benefits.json", "images.json"]))))
     return d / "data", d / "data.js"
 
 
@@ -87,9 +87,9 @@ def test_off():
     assert st == 403 and not body["ok"] and calls == []
     assert get(port, "/server.py")[0] == 404
     s.shutdown()
-    d, out = sandbox()
+    d, out = sandbox(extras=True)
     bd.build(d, out)  # 빌드도 외부 호출 없음(함수 자체가 네트워크 코드를 갖지 않음)
-    assert out.read_bytes() == REAL_JS  # 기존 19건 그대로
+    assert out.read_bytes() == REAL_JS  # 기존 데이터 그대로
 
 
 def test_origin_and_dup():

@@ -1,0 +1,18 @@
+{"groups":[
+ {"id":"living","label":"생활비 절약","members":["611000000126","DEMO_climate","DEMO_meal"]},
+ {"id":"housing_edu","label":"주거·교육","members":["611000000127","DEMO_scholarship","WLF00005247"]},
+ {"id":"job","label":"취업 준비","members":["DEMO_wing","DEMO_naeil","WLF00004791"]}],
+ "benefits":{
+  "611000000126":{"tiers":[{"max_income_ratio":null,"monthly_benefit":500000,"duration_months":6}],"basis":"data"},
+  "DEMO_climate":{"tiers":[{"max_income_ratio":null,"monthly_benefit":30000,"duration_months":12}],"basis":"demo"},
+  "DEMO_meal":{"tiers":[{"max_income_ratio":null,"monthly_benefit":20000,"duration_months":4}],"basis":"demo"},
+  "611000000127":{"tiers":[{"max_income_ratio":null,"monthly_benefit":200000,"duration_months":12}],"basis":"data"},
+  "DEMO_scholarship":{"tiers":[{"max_income_ratio":null,"monthly_benefit":250000,"duration_months":6}],"basis":"demo"},
+  "WLF00005247":{"tiers":[{"max_income_ratio":null,"monthly_benefit":150000,"duration_months":24}],"basis":"data"},
+  "DEMO_wing":{"tiers":[{"max_income_ratio":null,"monthly_benefit":100000,"duration_months":1}],"basis":"demo"},
+  "DEMO_naeil":{"tiers":[{"max_income_ratio":null,"monthly_benefit":3000000,"duration_months":1}],"basis":"data"},
+  "WLF00004791":{"tiers":[{"max_income_ratio":null,"monthly_benefit":300000,"duration_months":4}],"basis":"demo"}},
+ "exclusive":[
+  {"a":"611000000126","b":"DEMO_climate","basis":"demo"},
+  {"a":"DEMO_scholarship","b":"WLF00005247","basis":"demo"},
+  {"a":"DEMO_wing","b":"DEMO_naeil","basis":"demo"}]}

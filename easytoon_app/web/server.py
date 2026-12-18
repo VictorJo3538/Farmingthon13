@@ -96,16 +96,18 @@ class Handler(BaseHTTPRequestHandler):
             return self._json(200, {"enabled": bool(easytoon_app.API_ENABLED)})
         rel = "index.html" if path == "/" else path.lstrip("/")
         f = (WEB / rel).resolve()
-        if WEB not in f.parents or not f.is_file() or f.name in ("server.py", "build_data.py") or f.suffix not in TYPES:
+        if WEB not in f.parents or not f.is_file() or f.name in ("server.py", "build_data.py", "combo.py") or f.suffix not in TYPES:
             return self._json(404, {"ok": False})
         self._send(200, f.read_bytes(), TYPES[f.suffix])
 
     def do_POST(self):
-        if self.path != "/api/refresh":
+        if self.path not in ("/api/refresh", "/api/combo"):
             return self._json(404, {"ok": False})
         origin = self.headers.get("Origin", "")
         if not self._host_ok() or origin not in (f"http://127.0.0.1:{self.port}", f"http://localhost:{self.port}"):
             return self._json(403, {"ok": False, "error": "허용되지 않은 출처"})
+        if self.path == "/api/combo":
+            return self._combo()
         if not easytoon_app.API_ENABLED:
             return self._json(403, {"ok": False, "error": "저장된 데이터를 사용 중입니다."})
         if not _lock.acquire(blocking=False):
@@ -116,6 +118,19 @@ class Handler(BaseHTTPRequestHandler):
             self._json(500, {"ok": False, "error": f"{type(e).__name__}: {str(e)[:80]}"})
         finally:
             _lock.release()
+
+    def _combo(self):
+        try:
+            n = int(self.headers.get("Content-Length", 0))
+            body = json.loads(self.rfile.read(min(n, 10000)) or b"{}")
+            age = int(body["age"])
+            inc = body.get("income")
+            inc = None if inc in (None, "") else float(inc)
+        except (ValueError, KeyError, TypeError):
+            return self._json(400, {"ok": False, "error": "나이는 숫자여야 합니다."})
+        import combo
+        groups = combo.compute({"age": age, "income": inc, "sido": body.get("sido"), "sigungu": body.get("sigungu")})
+        self._json(200, {"ok": True, "groups": groups})
 
     do_PUT = do_DELETE = do_PATCH = lambda self: self._json(405, {"ok": False})
 

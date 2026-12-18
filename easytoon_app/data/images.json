@@ -1,0 +1,72 @@
+{
+ "WLF00005063": {
+  "thumb": "figma/w_restart.webp",
+  "webtoon": "credit.webp",
+  "webtoonTitle": "다시, 첫 문장부터"
+ },
+ "WLF00005180": {
+  "thumb": "figma/w_oven.webp",
+  "webtoon": "figma/story_oven.webp",
+  "webtoonTitle": "오븐은 딱 맞는데?"
+ },
+ "WLF00005219": {
+  "thumb": "figma/w_bus.webp",
+  "webtoon": "figma/story_bus.webp",
+  "webtoonTitle": "버스표 세 장"
+ },
+ "WLF00005221": {
+  "thumb": "figma/w_room.webp",
+  "webtoon": "figma/story_room.webp",
+  "webtoonTitle": "한 칸에 다 적었는데"
+ },
+ "WLF00005408": {
+  "thumb": "figma/w_receipt.webp",
+  "webtoon": "figma/story_receipt.webp",
+  "webtoonTitle": "책갈피가 된 영수증"
+ },
+ "WLF00005414": {
+  "thumb": "figma/w_orange.webp",
+  "webtoon": "figma/story_orange.webp",
+  "webtoonTitle": "주황색 파일 못 봤어?"
+ },
+ "WLF00005172": {
+  "thumb": "figma/w_exam.webp",
+  "webtoon": "figma/story_exam.webp",
+  "webtoonTitle": "시험 두 번 봤을 뿐인데"
+ },
+ "WLF00005234": {
+  "thumb": "figma/w_med.webp",
+  "webtoon": "figma/story_med.webp",
+  "webtoonTitle": "이번 달도 약값을 빼면"
+ },
+ "611000000127": {
+  "thumb": "figma/b_rent.webp",
+  "cover": "figma/d_rent.webp"
+ },
+ "611000000126": {
+  "thumb": "figma/b_allow.webp"
+ },
+ "DEMO_meal": {
+  "thumb": "figma/b_meal.webp",
+  "cover": "figma/d_meal.webp"
+ },
+ "DEMO_scholarship": {
+  "thumb": "figma/b_ks.webp",
+  "cover": "figma/d_ks.webp",
+  "hero": "figma/hero_home.webp",
+  "heroTitle": "등록금 어떡하지?"
+ },
+ "DEMO_climate": {
+  "thumb": "figma/b_climate.webp",
+  "cover": "figma/d_climate.webp"
+ },
+ "DEMO_wing": {
+  "thumb": "figma/b_wing.webp",
+  "cover": "figma/d_wing.webp",
+  "promo": "figma/w_suit.webp",
+  "promoTitle": "첫 면접, 뭐 입지?"
+ },
+ "DEMO_naeil": {
+  "thumb": "figma/b_naeil.webp"
+ }
+}

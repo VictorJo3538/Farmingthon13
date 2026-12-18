@@ -265,6 +265,23 @@ def set_others(chunk: str, titles: list) -> str:
     return "\n".join(lines[:row + 1] + cards + lines[end:])
 
 
+def drop_demo_notes(html: str) -> str:
+    """화면의 시연·가상 안내 문구를 지운다(원본 01~08.html과 extra/는 그대로)."""
+    for t in ("시연용으로 실제 서류는 발급되지 않아요.",
+              "실제 서류는 발급되지 않았어요.<br/>신청 전 원본과 발급일을 확인해 주세요.",
+              "시연용 혜택과 금액이에요.<br/>실제 신청이나 수혜에는 영향이 없어요."):
+        # 안내 첫 줄만 지우고, "원본과 발급일 확인" 안내는 남긴다
+        keep = "신청 전 원본과 발급일을 확인해 주세요." if "원본" in t else ""
+        if keep:
+            html = html.replace(t, keep)
+        else:
+            html = re.sub(r"<div\b[^<>]*>\s*" + re.escape(t) + r"\s*</div>", "", html)
+    for old, new in ((" · 시연용 예시", ""), (" · 시연용", ""), (" · 가상 이야기", ""),
+                     ("모의 발급", "발급"), ("시연용 조합이에요", "준비 중이에요")):
+        html = html.replace(old, new)
+    return html
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     files = {f: (HERE / f).read_text(encoding="utf-8", newline="") for f in sorted({f for _, f, _ in SCREENS})}
@@ -287,6 +304,8 @@ def main() -> None:
             body = set_others(body, [CYCLE[(k + d) % len(CYCLE)] for d in (1, 2, 3)])
         body = swap_icons(body, stats)
         body = fix_fonts(body)
+        if sid == "home":                               # 홈 글자 잘림: 고정 폭 → 늘어나는 폭 + 단어 단위 줄바꿈
+            body = body.replace("width: 167px;", "align-self: stretch; word-break: keep-all;").replace("width: 209px;", "align-self: stretch; word-break: keep-all;")
         body, nbtn = fix_watch_button(body); stats["watchbtn"] += nbtn
         if not (sid == "webtoon" or sid.startswith("webtoon-")):
             body = swap_webtoon_titles(body, oven=(f in ("01.html", "08.html") or sid.startswith("explore") or sid == "search-jachwi"))
@@ -326,6 +345,7 @@ def main() -> None:
             "chevUp": read_svg("ui/5.svg")[1], "chevDown": read_svg("ui/Chevron.svg")[1]}
     payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     html = (TEMPLATE.replace("__SECTIONS__", "\n".join(sections)).replace("__DATA__", payload))
+    html = drop_demo_notes(html)
     out = HERE / "app.html"
     out.write_text(html, encoding="utf-8", newline="\n")
 

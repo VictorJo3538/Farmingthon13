@@ -9,7 +9,9 @@ var YILogic = (function () {
     var place = b.sido + (b.sigungu ? " " + b.sigungu : "");
 
     // 1. 지역
-    if (p.sido == null) {
+    if (b.sido === "전국") {
+      ok.push("전국 어디서나 신청할 수 있어요");
+    } else if (p.sido == null) {
       ask.push("거주 지역을 입력하면 확인할 수 있어요");
     } else if (p.sido !== b.sido || (b.sigungu && p.sigungu != null && b.sigungu !== p.sigungu)) {
       if (b.residency === "flexible") ask.push("거주지가 달라도 가능한지 공고 확인 필요 (" + place + ")");
@@ -88,7 +90,7 @@ var YILogic = (function () {
   function regions(list) {
     var r = {};
     list.forEach(function (b) {
-      if (!b.sido) return;
+      if (!b.sido || b.sido === "전국") return;
       if (!r[b.sido]) r[b.sido] = [];
       if (b.sigungu && r[b.sido].indexOf(b.sigungu) < 0) r[b.sido].push(b.sigungu);
     });

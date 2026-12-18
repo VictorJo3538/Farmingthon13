@@ -1,7 +1,7 @@
 global.window = {};
 require("../data.js");
 const L = require("../js/logic.js");
-const D = window.YI_DATA, now = new Date("2026-12-19T12:00:00+09:00");
+const D = window.YI_DATA.filter(b => !b.extra), now = new Date("2026-12-19T12:00:00+09:00");
 const assert = require("assert");
 function groups(p) {
   const g = { 0: [], 1: [], 2: [], closed: [] };

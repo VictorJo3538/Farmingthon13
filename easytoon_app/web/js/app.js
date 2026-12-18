@@ -8,7 +8,7 @@
     { name: "saved", label: "보관함", icon: "saved", on: "4" },
     { name: "profile", label: "MY", icon: "profile", on: "profile" }
   ];
-  var TAB_OF = { home: "home", search: "search", match: "match", saved: "saved", prep: "saved", profile: "profile", road: "profile", schedule: "saved" };
+  var TAB_OF = { home: "home", search: "search", match: "match", combo: "match", saved: "saved", prep: "saved", profile: "profile", road: "profile", schedule: "saved" };
   var tabs = document.getElementById("tabs");
 
   function drawTabs(route) {

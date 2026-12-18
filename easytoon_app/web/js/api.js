@@ -6,12 +6,20 @@ window.YIApi = (function () {
   function list(arr) { return done(arr, { total: arr.length }); }
   function byId(id) { return all().filter(function (b) { return b.id === id; })[0] || null; }
 
+  /* 웹툰 있는 혜택을 앞으로(각 묶음 안의 순서 유지). 원본 배열은 바꾸지 않는다. */
+  function webtoonFirst(arr) {
+    var a = [], b = [];
+    arr.forEach(function (x) { (x && x.webtoon ? a : b).push(x); });
+    return a.concat(b);
+  }
+
   return {
+    webtoonFirst: webtoonFirst,
     getCategories: function () { return list(L.categories(all())); },
     getRegions: function () { return done(L.regions(all())); },
     listBenefits: function (opts) {
       opts = opts || {};
-      return list(L.search(all(), opts.q || "", opts.category || "전체"));
+      return list(webtoonFirst(L.search(all(), opts.q || "", opts.category || "전체")));
     },
     getBenefit: function (id) { return done(byId(id)); },
     getMatches: function () {
@@ -20,6 +28,11 @@ window.YIApi = (function () {
       L.rank(all(), st.profile || {}, now, st.entered).forEach(function (b) {
         var a = L.assess(b, st.profile || {}, now);
         out[a.group].push({ benefit: b, ok: a.ok, ask: a.ask, no: a.no });
+      });
+      [0, 1, 2].forEach(function (g) {
+        var w = [], n = [];
+        out[g].forEach(function (x) { (x.benefit.webtoon ? w : n).push(x); });
+        out[g] = w.concat(n);
       });
       return done(out, { total: all().length });
     },

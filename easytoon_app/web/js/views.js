@@ -52,9 +52,8 @@ window.YIViews = (function () {
     add(c, link(b.name, "#benefit/" + b.id, "name"));
     add(c, h("div", "sum", b.summary));
     var row = h("div", "row");
-    if (b.webtoon) {
-      add(row, h("img", "thumb", null, { src: b.webtoon.thumb, alt: "" }), h("span", "badge", "웹툰"));
-    }
+    if (b.thumb) add(row, h("img", "thumb", null, { src: b.thumb, alt: "" }));
+    if (b.webtoon) add(row, h("span", "badge", "웹툰"));
     var sp = h("span"); sp.style.flex = "1";
     add(row, sp, saveButton(b));
     add(c, row);
@@ -67,19 +66,22 @@ window.YIViews = (function () {
     var c = h("div", "lcard"), body = h("div", "lbody");
     var dd = L.dday(b, new Date());
     add(body, h("div", "lmeta", b.category + " · " + (dd ? "마감 " + dd : "조건 확인")), h("div", "lname", b.name), h("div", "lsum", b.summary));
-    add(c, grayOr(b.webtoon && b.webtoon.thumb, "lth"), body);
+    add(c, grayOr(b.thumb, "lth"), body);
     c.addEventListener("click", function () { go("#benefit/" + b.id); });
     return c;
   }
-  function poster(b, hash) {
+  function isStory(b) { return !!(b.webtoon || b.promo); }
+  function storyHash(b) { return (b.webtoon ? "#webtoon/" : "#benefit/") + b.id; }
+  function storyTitle(b) { return (b.webtoon ? b.webtoonTitle : b.promoTitle) || b.name; }
+  function poster(b, hash, story) {
     var c = h("div", "poster");
-    add(c, grayOr(b.webtoon && b.webtoon.thumb, "pimg"), h("div", "pt", b.name), h("div", "pc", b.category + " 지원"));
+    add(c, grayOr(b.thumb, "pimg"), h("div", "pt", story ? storyTitle(b) : b.name), h("div", "pc", b.category + " 지원"));
     c.addEventListener("click", function () { go(hash); });
     return c;
   }
-  function posterGrid(list, hashOf) {
+  function posterGrid(list, hashOf, story) {
     var g = h("div", "posters");
-    list.forEach(function (b) { add(g, poster(b, hashOf(b))); });
+    list.forEach(function (b) { add(g, poster(b, hashOf(b), story)); });
     return g;
   }
 
@@ -232,16 +234,17 @@ window.YIViews = (function () {
       var m = r[0].data, st = S.get();
       var root = h("div");
       add(root, h("div", "logo", "청년이지툰"));
-      var wt = r[1].data.filter(function (x) { return x.webtoon; });
+      var wt = r[1].data.filter(isStory);
       var ranked = m[0].concat(m[1], m[2]).map(function (x) { return x.benefit; });
-      var top = ranked.filter(function (x) { return x.webtoon; })[0] || wt[0];
+      var top = ranked.filter(function (x) { return x.hero; })[0] || r[1].data.filter(function (x) { return x.hero; })[0] ||
+        ranked.filter(function (x) { return x.webtoon; })[0] || r[1].data.filter(function (x) { return x.webtoon; })[0];
       add(root, h("div", "h-title", "오늘의 혜택"));
       if (top) {
         var hero = h("div", "card hero"), hb = h("div", "hbody"), hbt = h("div", "hbtns");
-        var wbtn = btn("▷ 웹툰 보기", "hbtn w148", function () { go("#webtoon/" + top.id); });
+        var wbtn = top.webtoon ? btn("▷ 웹툰 보기", "hbtn w148", function () { go("#webtoon/" + top.id); }) : null;
         add(hbt, wbtn, btn("핵심 정보", "hbtn w94", function () { go("#benefit/" + top.id); }), saveButton(top, "hbtn w76"));
-        add(hb, h("div", "hmeta", "오늘의 추천 · " + top.name), h("div", "htitle", top.name), hbt);
-        add(hero, h("img", "himg", null, { src: top.webtoon.image, alt: "" }), hb);
+        add(hb, h("div", "hmeta", "오늘의 추천 · " + top.name), h("div", "htitle", top.heroTitle || (top.webtoon && top.webtoonTitle) || top.name), hbt);
+        add(hero, grayOr(top.hero || (top.webtoon && top.webtoon.image) || top.thumb, "himg"), hb);
         add(root, hero);
       }
       if (!st.entered) {
@@ -264,10 +267,10 @@ window.YIViews = (function () {
       }
       if (wt.length) {
         add(root, title("지금 읽어볼 이야기"));
-        add(root, posterGrid(wt, function (b) { return "#webtoon/" + b.id; }));
+        add(root, posterGrid(wt, storyHash, true));
       }
       add(root, title("한눈에 보는 혜택"));
-      ranked.slice(0, 3).forEach(function (b) { add(root, listCard(b)); });
+      window.YIApi.webtoonFirst(ranked).slice(0, 3).forEach(function (b) { add(root, listCard(b)); });
       show(root);
     });
   }
@@ -296,9 +299,9 @@ window.YIViews = (function () {
         results.replaceChildren();
         if (!r[1].data.length) { add(results, empty("검색 결과가 없어요. 다른 단어로 찾아보세요.")); return; }
         if (posterMode) {
-          var wl = r[1].data.filter(function (b) { return b.webtoon; });
+          var wl = r[1].data.filter(isStory);
           if (!wl.length) add(results, empty("웹툰이 있는 혜택이 없어요."));
-          else add(results, posterGrid(wl, function (b) { return "#webtoon/" + b.id; }));
+          else add(results, posterGrid(wl, storyHash, true));
         } else r[1].data.forEach(function (b) { add(results, listCard(b)); });
       });
     }
@@ -323,6 +326,7 @@ window.YIViews = (function () {
       S.addRecent(b.id);
       var root = h("div");
       add(root, back(), h("div", "meta dim", b.category + " · " + place(b)), h("h2", null, b.name));
+      if (b.cover) add(root, h("img", "cover-img", null, { src: b.cover, alt: "" }));
       var cyc = [b.supportCycle, b.supportType].filter(Boolean).join(" · ");
       if (cyc) add(root, h("p", "dim", "지원 " + cyc));
       var dd = L.dday(b, new Date());
@@ -354,17 +358,114 @@ window.YIViews = (function () {
       var b = r.data;
       if (!b || !b.webtoon) { show(empty("웹툰이 없어요."), link("홈으로", "#home", "btn sub")); return; }
       var root = h("div");
-      add(root, back(), h("h2", null, b.name), h("img", "webtoon-img", null, { src: b.webtoon.image, alt: b.name + " 웹툰" }),
-        link("핵심 정보", "#benefit/" + b.id, "btn"));
+      var wtitle = b.webtoonTitle || b.name;
+      add(root, back(), h("h2", null, wtitle), h("img", "webtoon-img", null, { src: b.webtoon.image, alt: wtitle + " 웹툰" }));
+      section(root, "지원 내용", b.content);
+      section(root, "지원 대상", b.target);
+      add(root, link("핵심 정보", "#benefit/" + b.id, "btn"));
       show(root);
     });
+  }
+
+  /* ---------- 3칸 탭 ---------- */
+  function tab3(cur) {
+    var t = h("div", "tab3");
+    [["맞춤 혜택", "#match"], ["수혜 로드맵", "#road"], ["추천 조합", "#combo"]].forEach(function (x) {
+      add(t, link(x[0], x[1], x[1] === cur ? "on" : ""));
+    });
+    return t;
+  }
+  function man(n) { return Math.round(n / 10000).toLocaleString("ko-KR") + "만 원"; }
+
+  /* ---------- combo ---------- */
+  var comboIdx = 0;
+  function combo() {
+    var root = h("div");
+    add(root, tab3("#combo"), title("추천 조합"));
+    show(root);
+    var p = S.get().profile;
+    if (!p || p.age == null || p.age === "") {
+      add(root, empty("나이를 입력하면 조합을 계산해 드려요."), link("조건 입력하기", "#match", "btn"));
+      return;
+    }
+    if (location.protocol === "file:") { add(root, empty("서버로 실행해야 조합을 계산할 수 있어요")); return; }
+    fetch("/api/combo", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ age: p.age, income: p.income, sido: p.sido, sigungu: p.sigungu }) })
+      .then(function (r) { if (!r.ok) throw new Error("x"); return r.json(); })
+      .then(function (res) {
+        var gs = (res && res.groups) || [];
+        if (!gs.length) { add(root, empty("조건에 맞는 조합이 없어요")); return; }
+        if (comboIdx >= gs.length) comboIdx = 0;
+        var body = h("div");
+        function draw() {
+          var g = gs[comboIdx];
+          body.replaceChildren();
+          if (!g.items.length) { add(body, empty("조건에 맞는 조합이 없어요")); return; }
+          var tot = h("div", "ctotal"), demo = g.items.some(function (i) { return i.demo; });
+          add(tot, h("div", "cl", g.label + " · 예상 총 지원금"), h("div", "cm", "최대 " + man(g.total)),
+            h("div", "cs", "혜택 " + g.items.length + "개 · 12개월 안에 받는 금액"));
+          var box = h("div", "ccard");
+          add(box, tot);
+          var names = {};
+          g.items.forEach(function (i) {
+            var b = null;
+            A.getBenefit(i.id).then(function (r) { b = r.data; names[i.id] = b; });
+          });
+          var rows = h("div"); add(box, rows);
+          var fill = Promise.all(g.items.map(function (i) { return A.getBenefit(i.id); })).then(function (rs) {
+            g.items.forEach(function (i, k) {
+              var b = rs[k].data; if (!b) return;
+              var it = h("div", "citem");
+              add(it, grayOr(b.thumb, "cth"));
+              var tx = h("div", "ctx");
+              add(tx, h("div", "cn", b.name), h("div", "cd", "월 " + man(i.monthly) + " × " + i.months + "개월"));
+              add(it, tx, h("div", "cn", man(i.amount)));
+              it.addEventListener("click", function () { go("#benefit/" + i.id); });
+              add(rows, it);
+            });
+            var all = (g.swaps || []).concat(g.excluded || []);
+            return Promise.all(all.map(function (x) { return A.getBenefit(x.from || x.id); }).concat(
+              (g.swaps || []).map(function (x) { return A.getBenefit(x.to); })));
+          }).then(function (bs) {
+            var nm = function (id) { var b = byIdLocal(bs, id); return b ? b.name : id; };
+            if (g.swaps && g.swaps.length) {
+              var d = h("details", "cdet");
+              add(d, h("summary", null, "교체 전후 비교하기"));
+              g.swaps.forEach(function (x) {
+                add(d, h("p", "dim", nm(x.from) + " → " + nm(x.to) + " 로 바꾸면 총 " + man(x.total) + " (" +
+                  (x.diff < 0 ? man(-x.diff) + " 줄어요" : "차이 " + man(x.diff)) + ")"));
+              });
+              add(body, d);
+            }
+            if (g.excluded && g.excluded.length) {
+              add(body, h("h3", null, "제외된 혜택"));
+              g.excluded.forEach(function (x) { add(body, h("p", "dim", nm(x.id) + " · " + x.reason)); });
+            }
+          });
+          add(body, box);
+          return fill;
+        }
+        function byIdLocal(bs, id) { return bs.map(function (r) { return r.data; }).filter(function (b) { return b && b.id === id; })[0]; }
+        var chips = h("div", "cchips");
+        gs.forEach(function (g, i) {
+          var c = btn(g.label, "cchip" + (i === comboIdx ? " on" : ""), function () {
+            comboIdx = i;
+            Array.prototype.forEach.call(chips.children, function (k, j) { k.className = "cchip" + (j === i ? " on" : ""); });
+            draw();
+          });
+          add(chips, c);
+        });
+        add(root, chips, body);
+        draw();
+      })
+      .catch(function () { add(root, empty("서버로 실행해야 조합을 계산할 수 있어요")); });
   }
 
   /* ---------- match ---------- */
   function match() {
     Promise.all([A.getRegions(), A.listBenefits({})]).then(function (rr) {
       var root = h("div");
-      add(root, title("맞춤 혜택"));
+      add(root, tab3("#match"), title("맞춤 혜택"));
       var out = h("div");
       function results() {
         A.getMatches().then(function (r) {
@@ -493,7 +594,7 @@ window.YIViews = (function () {
         groups[i][1].push(x.benefit);
       });
       var root = h("div");
-      add(root, back(), title("수혜 로드맵"));
+      add(root, tab3("#road"), title("수혜 로드맵"));
       add(root, periodFold(all.map(function (x) { return x.benefit; })));
       groups.forEach(function (g) {
         add(root, h("h3", null, g[0] + " " + g[1].length + "건"));
@@ -615,5 +716,5 @@ window.YIViews = (function () {
     });
   }
 
-  return { home: home, search: search, benefit: benefit, webtoon: webtoon, match: match, saved: saved, prep: prep, road: road, schedule: schedule, profile: profile };
+  return { home: home, search: search, benefit: benefit, webtoon: webtoon, match: match, saved: saved, prep: prep, road: road, combo: combo, schedule: schedule, profile: profile };
 })();

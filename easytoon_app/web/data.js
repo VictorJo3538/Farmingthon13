@@ -1,5 +1,282 @@
 window.YI_DATA = [
  {
+  "id": "611000000126",
+  "extra": true,
+  "source": "gov24",
+  "name": "서울 청년수당",
+  "sido": "서울특별시",
+  "sigungu": null,
+  "summary": "월 50만 원, 최대 6개월",
+  "target": "서울에 사는 19~34세 미취업 청년. 중위소득 150% 이하.",
+  "criteria": "",
+  "content": "월 50만 원을 최대 6개월 지원 (체크카드 사용 원칙)",
+  "applyMethod": "온라인 신청",
+  "supportCycle": null,
+  "supportType": null,
+  "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002456&bnefType=all&svcId=611",
+  "contacts": [],
+  "attachments": [],
+  "category": "생활",
+  "keywords": [
+   "청년수당",
+   "취업준비"
+  ],
+  "ageMin": 19,
+  "ageMax": 34,
+  "incomeMax": 150,
+  "residency": "required",
+  "applyStart": null,
+  "applyEnd": null,
+  "documents": [],
+  "conditions": [],
+  "thumb": "img/figma/b_allow.webp",
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
+ },
+ {
+  "id": "611000000127",
+  "extra": true,
+  "source": "demo",
+  "name": "서울시 청년월세지원",
+  "sido": "서울특별시",
+  "sigungu": null,
+  "summary": "생애 1회, 최대 240만 원",
+  "target": "서울 월세 거주 19~39세 무주택 청년 1인 가구. 기준 중위소득 150% 이하.",
+  "criteria": "",
+  "content": "최대 12개월간 월 20만 원 범위에서 월세 지원",
+  "applyMethod": "온라인 신청",
+  "supportCycle": null,
+  "supportType": null,
+  "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002457&bnefType=all&svcId=611",
+  "contacts": [],
+  "attachments": [],
+  "category": "주거",
+  "keywords": [
+   "월세",
+   "자취",
+   "주거"
+  ],
+  "ageMin": 19,
+  "ageMax": 39,
+  "incomeMax": 150,
+  "residency": "required",
+  "applyStart": null,
+  "applyEnd": "2026-05-19T18:00:00+09:00",
+  "documents": [],
+  "conditions": [],
+  "thumb": "img/figma/b_rent.webp",
+  "cover": "img/figma/d_rent.webp",
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
+ },
+ {
+  "id": "DEMO_climate",
+  "extra": true,
+  "source": "demo",
+  "name": "서울 기후동행패스",
+  "sido": "서울특별시",
+  "sigungu": null,
+  "summary": "청년 월 교통비 30% 환급",
+  "target": "주민등록상 서울시민 중 만 19~39세 청년",
+  "criteria": "",
+  "content": "청년 월 교통비 30% 환급 기준 적용. 이용 실적 등 조건 확인",
+  "applyMethod": "카드 발급 및 적용 시점은 서울시 안내 참고",
+  "supportCycle": null,
+  "supportType": null,
+  "officialUrl": null,
+  "contacts": [],
+  "attachments": [],
+  "category": "생활",
+  "keywords": [
+   "교통비",
+   "교통"
+  ],
+  "ageMin": 19,
+  "ageMax": 39,
+  "incomeMax": null,
+  "residency": "required",
+  "applyStart": null,
+  "applyEnd": null,
+  "documents": [],
+  "conditions": [],
+  "thumb": "img/figma/b_climate.webp",
+  "cover": "img/figma/d_climate.webp",
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
+ },
+ {
+  "id": "DEMO_meal",
+  "extra": true,
+  "source": "demo",
+  "name": "천원의 아침밥",
+  "sido": "전국",
+  "sigungu": null,
+  "summary": "학생 부담 한 끼 1,000원",
+  "target": "사업 참여 대학 학생. 학교별 대상과 식당 확인",
+  "criteria": "",
+  "content": "학생 부담 한 끼 1,000원",
+  "applyMethod": "학교별 운영일·배식 시간 확인",
+  "supportCycle": null,
+  "supportType": null,
+  "officialUrl": null,
+  "contacts": [],
+  "attachments": [],
+  "category": "생활",
+  "keywords": [
+   "아침밥",
+   "식비",
+   "대학생"
+  ],
+  "ageMin": null,
+  "ageMax": null,
+  "incomeMax": null,
+  "residency": "flexible",
+  "applyStart": null,
+  "applyEnd": null,
+  "documents": [],
+  "conditions": [],
+  "thumb": "img/figma/b_meal.webp",
+  "cover": "img/figma/d_meal.webp",
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
+ },
+ {
+  "id": "DEMO_naeil",
+  "extra": true,
+  "source": "demo",
+  "name": "국민내일배움카드",
+  "sido": "전국",
+  "sigungu": null,
+  "summary": "5년간 훈련비 300만~500만 원 한도",
+  "target": "직업훈련이 필요한 국민. 세부 제외 대상은 공식 안내 확인",
+  "criteria": "",
+  "content": "5년간 훈련비 300만~500만 원 한도",
+  "applyMethod": "공식 안내에서 확인",
+  "supportCycle": null,
+  "supportType": null,
+  "officialUrl": null,
+  "contacts": [],
+  "attachments": [],
+  "category": "교육",
+  "keywords": [
+   "훈련",
+   "교육",
+   "자격"
+  ],
+  "ageMin": null,
+  "ageMax": null,
+  "incomeMax": null,
+  "residency": "flexible",
+  "applyStart": null,
+  "applyEnd": null,
+  "documents": [],
+  "conditions": [],
+  "thumb": "img/figma/b_naeil.webp",
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
+ },
+ {
+  "id": "DEMO_scholarship",
+  "extra": true,
+  "source": "demo",
+  "name": "2027년 1학기 국가장학금",
+  "sido": "전국",
+  "sigungu": null,
+  "summary": "유형과 학자금 지원구간 등에 따라 차등 지원",
+  "target": "신입생·재학생·편입생·재입학생·복학생 등. 유형별 소득·성적 기준 확인",
+  "criteria": "",
+  "content": "유형과 학자금 지원구간 등에 따라 차등 지원",
+  "applyMethod": "공식 안내에서 확인",
+  "supportCycle": null,
+  "supportType": null,
+  "officialUrl": null,
+  "contacts": [],
+  "attachments": [],
+  "category": "교육",
+  "keywords": [
+   "장학금",
+   "등록금"
+  ],
+  "ageMin": null,
+  "ageMax": null,
+  "incomeMax": null,
+  "residency": "flexible",
+  "applyStart": "2026-11-24T09:00:00+09:00",
+  "applyEnd": "2027-01-07T18:00:00+09:00",
+  "documents": [],
+  "conditions": [],
+  "thumb": "img/figma/b_ks.webp",
+  "cover": "img/figma/d_ks.webp",
+  "hero": "img/figma/hero_home.webp",
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": "등록금 어떡하지?",
+  "promoTitle": null
+ },
+ {
+  "id": "DEMO_wing",
+  "extra": true,
+  "source": "demo",
+  "name": "서울 취업날개",
+  "sido": "서울특별시",
+  "sigungu": null,
+  "summary": "면접 정장 등 1회 3박 4일, 연 최대 10회 무료",
+  "target": "서울 거주 고교 졸업예정자부터 만 39세까지 구직자",
+  "criteria": "",
+  "content": "면접 정장 등 1회 3박 4일, 연 최대 10회 무료",
+  "applyMethod": "업체별 예약 가능일 확인",
+  "supportCycle": null,
+  "supportType": null,
+  "officialUrl": null,
+  "contacts": [],
+  "attachments": [],
+  "category": "취업",
+  "keywords": [
+   "면접",
+   "정장",
+   "취업"
+  ],
+  "ageMin": null,
+  "ageMax": 39,
+  "incomeMax": null,
+  "residency": "required",
+  "applyStart": null,
+  "applyEnd": null,
+  "documents": [],
+  "conditions": [],
+  "thumb": "img/figma/b_wing.webp",
+  "cover": "img/figma/d_wing.webp",
+  "hero": null,
+  "promo": "img/figma/w_suit.webp",
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": "첫 면접, 뭐 입지?"
+ },
+ {
   "id": "WLF00000549",
   "name": "청년 전세대출금 이자 지원",
   "sido": "충청북도",
@@ -50,7 +327,14 @@ window.YI_DATA = [
     "evidence": "무주택자(주민등록상 세대주"
    }
   ],
-  "webtoon": null
+  "thumb": null,
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00002729",
@@ -91,7 +375,14 @@ window.YI_DATA = [
   "applyEnd": "2026-06-19T18:00:00+09:00",
   "documents": [],
   "conditions": [],
-  "webtoon": null
+  "thumb": null,
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00003529",
@@ -136,7 +427,14 @@ window.YI_DATA = [
   "applyEnd": null,
   "documents": [],
   "conditions": [],
-  "webtoon": null
+  "thumb": null,
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00004004",
@@ -188,7 +486,14 @@ window.YI_DATA = [
     "evidence": "월세 주택에 거주"
    }
   ],
-  "webtoon": null
+  "thumb": null,
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00004197",
@@ -229,7 +534,14 @@ window.YI_DATA = [
   "applyEnd": null,
   "documents": [],
   "conditions": [],
-  "webtoon": null
+  "thumb": null,
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00004791",
@@ -276,7 +588,14 @@ window.YI_DATA = [
     "evidence": "미취업 청년"
    }
   ],
-  "webtoon": null
+  "thumb": null,
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00005040",
@@ -339,7 +658,14 @@ window.YI_DATA = [
    }
   ],
   "conditions": [],
-  "webtoon": null
+  "thumb": null,
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00005041",
@@ -375,7 +701,14 @@ window.YI_DATA = [
   "applyEnd": null,
   "documents": [],
   "conditions": [],
-  "webtoon": null
+  "thumb": null,
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00005063",
@@ -417,10 +750,17 @@ window.YI_DATA = [
   "applyEnd": null,
   "documents": [],
   "conditions": [],
+  "thumb": "img/figma/w_restart.webp",
+  "cover": null,
+  "hero": null,
+  "promo": null,
   "webtoon": {
    "image": "img/credit.webp",
-   "thumb": "img/credit_thumb.webp"
-  }
+   "thumb": "img/figma/w_restart.webp"
+  },
+  "webtoonTitle": "다시, 첫 문장부터",
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00005172",
@@ -476,7 +816,17 @@ window.YI_DATA = [
     "evidence": "동대문구 거주 미취업청년"
    }
   ],
-  "webtoon": null
+  "thumb": "img/figma/w_exam.webp",
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": {
+   "image": "img/figma/story_exam.webp",
+   "thumb": "img/figma/w_exam.webp"
+  },
+  "webtoonTitle": "시험 두 번 봤을 뿐인데",
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00005180",
@@ -517,10 +867,17 @@ window.YI_DATA = [
   "applyEnd": null,
   "documents": [],
   "conditions": [],
+  "thumb": "img/figma/w_oven.webp",
+  "cover": null,
+  "hero": null,
+  "promo": null,
   "webtoon": {
-   "image": "img/startup.webp",
-   "thumb": "img/startup_thumb.webp"
-  }
+   "image": "img/figma/story_oven.webp",
+   "thumb": "img/figma/w_oven.webp"
+  },
+  "webtoonTitle": "오븐은 딱 맞는데?",
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00005219",
@@ -561,10 +918,17 @@ window.YI_DATA = [
   "applyEnd": null,
   "documents": [],
   "conditions": [],
+  "thumb": "img/figma/w_bus.webp",
+  "cover": null,
+  "hero": null,
+  "promo": null,
   "webtoon": {
-   "image": "img/interview.webp",
-   "thumb": "img/interview_thumb.webp"
-  }
+   "image": "img/figma/story_bus.webp",
+   "thumb": "img/figma/w_bus.webp"
+  },
+  "webtoonTitle": "버스표 세 장",
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00005221",
@@ -616,10 +980,17 @@ window.YI_DATA = [
     "evidence": "무주택 청년"
    }
   ],
+  "thumb": "img/figma/w_room.webp",
+  "cover": null,
+  "hero": null,
+  "promo": null,
   "webtoon": {
-   "image": "img/rent.webp",
-   "thumb": "img/rent_thumb.webp"
-  }
+   "image": "img/figma/story_room.webp",
+   "thumb": "img/figma/w_room.webp"
+  },
+  "webtoonTitle": "한 칸에 다 적었는데",
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00005234",
@@ -660,7 +1031,17 @@ window.YI_DATA = [
   "applyEnd": null,
   "documents": [],
   "conditions": [],
-  "webtoon": null
+  "thumb": "img/figma/w_med.webp",
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": {
+   "image": "img/figma/story_med.webp",
+   "thumb": "img/figma/w_med.webp"
+  },
+  "webtoonTitle": "이번 달도 약값을 빼면",
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00005247",
@@ -696,7 +1077,14 @@ window.YI_DATA = [
   "applyEnd": null,
   "documents": [],
   "conditions": [],
-  "webtoon": null
+  "thumb": null,
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00005408",
@@ -753,7 +1141,17 @@ window.YI_DATA = [
     "evidence": "강북구 소재 대학교에 재학(휴학) 중인"
    }
   ],
-  "webtoon": null
+  "thumb": "img/figma/w_receipt.webp",
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": {
+   "image": "img/figma/story_receipt.webp",
+   "thumb": "img/figma/w_receipt.webp"
+  },
+  "webtoonTitle": "책갈피가 된 영수증",
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00005414",
@@ -796,7 +1194,17 @@ window.YI_DATA = [
     "evidence": "신혼부부"
    }
   ],
-  "webtoon": null
+  "thumb": "img/figma/w_orange.webp",
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": {
+   "image": "img/figma/story_orange.webp",
+   "thumb": "img/figma/w_orange.webp"
+  },
+  "webtoonTitle": "주황색 파일 못 봤어?",
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00005616",
@@ -841,7 +1249,14 @@ window.YI_DATA = [
   "applyEnd": null,
   "documents": [],
   "conditions": [],
-  "webtoon": null
+  "thumb": null,
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
  },
  {
   "id": "WLF00006130",
@@ -877,6 +1292,13 @@ window.YI_DATA = [
   "applyEnd": null,
   "documents": [],
   "conditions": [],
-  "webtoon": null
+  "thumb": null,
+  "cover": null,
+  "hero": null,
+  "promo": null,
+  "webtoon": null,
+  "webtoonTitle": null,
+  "heroTitle": null,
+  "promoTitle": null
  }
 ];

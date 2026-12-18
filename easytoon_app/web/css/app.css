@@ -38,6 +38,7 @@ ul.lines li::before { position: absolute; left: 0; }
 ul.lines li.ok::before { content: "✓"; color: var(--accent); }
 ul.lines li.ask::before { content: "?"; color: var(--dim); }
 .webtoon-img { width: 100%; display: block; border-radius: 12px; }
+.cover-img { width: 100%; display: block; border-radius: 12px; margin: 8px 0 12px; }
 .bar { height: 8px; background: var(--press); border-radius: 8px; overflow: hidden; margin: 8px 0; }
 .bar > i { display: block; height: 100%; background: var(--accent); }
 .check { display: flex; gap: 10px; align-items: center; background: var(--card); border-radius: 16px; padding: 14px 16px; margin-bottom: 8px; cursor: pointer; }
@@ -116,3 +117,23 @@ details.fold .row { display: flex; gap: 10px; margin-top: 10px; }
 .crow2 a { font-size: 13px; color: #B4B4BE; }
 .chips, .hscroll { scrollbar-width: none; }
 .chips::-webkit-scrollbar, .hscroll::-webkit-scrollbar { display: none; }
+
+/* 9B 추천 조합 */
+.tab3{display:flex;gap:4px;padding:4px;background:#252529;border-radius:14px;margin-bottom:16px}
+.tab3 a{flex:1;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#BCBCC6;text-decoration:none}
+.tab3 a.on{background:#07A0CC;color:#FAFAFC}
+.cchips{display:flex;gap:4px;margin-bottom:12px}
+.cchip{flex:1;height:42px;border-radius:10px;border:0;font:700 14px inherit;font-family:inherit;background:#252529;color:#BCBCC6}
+.cchip.on{background:#fff;color:#151515}
+.ccard{background:#252529;border-radius:17px;overflow:hidden;margin-bottom:12px}
+.ctotal{padding:17px;background:linear-gradient(270deg,#0D2F39,#01191F)}
+.ctotal .cl{font-size:13px;font-weight:700;color:#B8DDE7}
+.ctotal .cm{font-size:28px;font-weight:700}
+.ctotal .cs{font-size:13px;font-weight:500;color:#B8DDE7}
+.citem{display:flex;align-items:center;gap:12px;padding:15px;cursor:pointer}
+.cth{width:44px;height:56px;border-radius:8px;object-fit:cover;background:#3a3a40;flex:none}
+.ctx{flex:1;min-width:0}
+.citem .cn{font-size:16px;font-weight:700}
+.citem .cd{font-size:13px;font-weight:500;color:#B4B4BE}
+.cdet{margin:12px 0}
+.hero .htitle,.hero .hmeta,.lcard .lname,.poster .pt,h2{word-break:keep-all;overflow-wrap:anywhere}
